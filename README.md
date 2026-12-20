@@ -2,9 +2,7 @@
 [![C/C++ CI](https://github.com/ZgblKylin/Cpp-Utilities/workflows/C/C++%20CI/badge.svg)](https://github.com/ZgblKylin/Cpp-Utilities/actions)
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/e491773949f64a2ab684c3769b0b4d81)](https://app.codacy.com/gh/ZgblKylin/Cpp-Utilities?utm_source=github.com&utm_medium=referral&utm_content=ZgblKylin/Cpp-Utilities&utm_campaign=Badge_Grade)
 [![Coverage Status](https://coveralls.io/repos/github/ZgblKylin/Cpp-Utilities/badge.svg?branch=master)](https://coveralls.io/github/ZgblKylin/Cpp-Utilities?branch=master)
-[![996.icu](https://img.shields.io/badge/link-996.icu-red.svg)](https://996.icu)
-[![LICENSE](https://img.shields.io/badge/license-MPL-green.svg)](https://www.mozilla.org/en-US/MPL/)
-[![LICENSE](https://img.shields.io/badge/license-Anti%20996-blue.svg)](https://github.com/996icu/996.ICU/blob/master/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 ## Details
 
@@ -12,8 +10,4 @@ See branch `gh-pages`(offline) or [GitHub Pages](https://zgblkylin.github.io/Cpp
 
 ## License
 
-This work is dual-licensed under [Anti 996 License & Mozilla Public License](LICENSE).
-
-Click here for more info about [Anti 996 Project](https://996.icu/#/en_US).
-
-Copyright (c) 2019 Fei Chong.
+This work is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
